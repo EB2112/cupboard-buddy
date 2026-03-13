@@ -2,6 +2,7 @@ import Input from "./Input"
 import Select from "./Select"
 import Button from "./Button"
 import { useRef, useState} from "react"
+import CameraScanner from "./CameraScanner"
 
 
 export default function FoodForm({submitFood,  handlePopup, locations, handleSaveLocation}){
@@ -39,6 +40,8 @@ function handleSubmit(){
 }
 
     return(
+        <>
+        <CameraScanner/>
         <div className="w-full max-w-2xl px-4">
             <Input ref={name} type={"text"} label={"Food Name"}/>
             <Input ref={qty} type={"number"} label={"Quantity"}/>
@@ -53,5 +56,6 @@ function handleSubmit(){
             <p className="flex justify-end gap-4 mt-4"> <Button onClick={handleSubmit} text={"Save"}/>
                 <Button text={"Cancel"}/></p>
         </div>
+        </>
     )
 }
