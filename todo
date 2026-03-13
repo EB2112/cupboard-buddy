@@ -1,0 +1,17 @@
+TODO:
+-Button.jsx ✔️
+-rough save mechaninc✔️
+-food  display✔️
+-FoodItem.jsx✔️
+-CREATE ✔️
+-READ✔️
+-UPDATE✔️
+-DELETE✔️
+-add location✔️
+-sorting ✔️
+-bulk add
+-info page
+  -expiry timeline
+  -expiriy alerts
+-Big long term:
+  -barcode scanner w/ open food facts api
