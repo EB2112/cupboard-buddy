@@ -41,7 +41,7 @@ function handleSubmit(){
 
     return(
         <>
-        <CameraScanner/>
+        <CameraScanner nameRef={name}/>
         <div className="w-full max-w-2xl px-4">
             <Input ref={name} type={"text"} label={"Food Name"}/>
             <Input ref={qty} type={"number"} label={"Quantity"}/>
